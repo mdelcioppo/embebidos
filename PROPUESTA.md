@@ -15,7 +15,7 @@
 ## 1. Selección del proyecto a implementar
 
 ### 1.1 Objetivo del proyecto y resultados esperados
-El objetivo principal de este proyecto es diseñar e implementar un **controlador de horno gastronómico eléctrico inteligente** basado en la placa de desarrollo **STM32 NUCLEO-F103RB**. El sistema permitirá gestionar el proceso de cocción mediante la selección de modos de operación, control preciso de temperatura, temporización y ajuste del sentido/fuente de calor (superior, inferior, ambos, etc).
+El objetivo principal de este proyecto es diseñar e implementar un **controlador de horno gastronómico eléctrico inteligente** basado en la placa de desarrollo **STM32 NUCLEO-F103RB**. El sistema permitirá gestionar el proceso de cocción mediante la selección de modos de  operación, control preciso de temperatura, temporización y ajuste del sentido/fuente de calor (superior, inferior, ambos, etc).
 
 Adicionalmente, el sistema ofrecerá:
 * **Conectividad remota vía Bluetooth (módulo HM-10):** Monitoreo y configuración de recetas o parámetros desde una aplicación móvil.
